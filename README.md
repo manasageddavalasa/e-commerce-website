@@ -61,3 +61,20 @@ Open the local URL displayed in your terminal to view the application.
 
 - GitHub: https://github.com/manasageddavalasa
 - LinkedIn: https://www.linkedin.com/in/manasa-geddavalasa
+
+- ## Screenshots
+
+### Home Page
+![Home Page](screenshots/homepage.png)
+
+### Men Products
+![Men Products](screenshots/men-products.png)
+
+### Women Products
+![Women Products](screenshots/women-products.png)
+
+### Kids Products
+![Kids Products](screenshots/kids-products.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/cart.png)
